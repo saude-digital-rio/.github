@@ -12,26 +12,36 @@
 
 O **Comitê de Inovação e Tecnologia (CIT)** da Secretaria Municipal de Saúde do Rio de Janeiro (SMS-Rio) apoia a tecnologia da saúde pública da cidade. Atuamos junto às subsecretarias e aos órgãos da SMS, como SUBGERAL, SUBPAV, SUBHUE, SUBG e IVISA-Rio.
 
-Nosso trabalho é transformar necessidades das áreas em soluções digitais seguras, sustentáveis e que funcionam no dia a dia de quem atende a população.
+Nosso trabalho é:
+	
+- Implementar e gerenciar as ações de dados alinhados com a inovação e tecnologia em saúde, em conformidade com as diretrizes do Sistema Único de Saúde - SUS e com as prioridades estratégicas do município do Rio de Janeiro;
+- gerenciar as ações de integração, interoperabilidade e segurança dos dados para subsidiar a tomada de decisão, o monitoramento e a avaliação das ações e serviços de saúde, com vistas à consolidação de políticas públicas baseadas em evidências;
+- monitorar o repositório de dados centralizados da Secretaria Municipal de Saúde, com a função de centralização, integração, catalogação e compartilhamento de dados;
+- prestar apoio técnico às unidades e setores da SMS na incorporação e uso adequado de tecnologia da informação, inteligência artificial e soluções de armazenamento e proteção de dados;
+- promover:
+  - a pesquisa, o desenvolvimento e a adoção de soluções inovadoras, tecnológicas, organizacionais e digitais, que promovam o acesso, a qualidade e a eficiência dos serviços de saúde no município, observando as boas práticas de segurança da informação e a conformidade com a Lei Geral de Proteção de Dados (LGPD);
+  - a cultura da inovação e da transformação digital no âmbito da SMS, com a capacitação dos colaboradores em eventos com a temática de inovação;
+  - a cultura de governança de dados e articulação com as subsecretarias da SMS;
+- assessorar tecnicamente os projetos estratégicos da SMS que envolvam tecnologia, inovação e transformação digital, contribuindo para a concepção e desenvolvimento de sistemas digitais institucionais;
+- propor mecanismos de controle de acesso aos dados geridos, para a proteção das informações nos produtos tecnológicos sob responsabilidade da sua área de atuação.
 
-## Nossos projetos
+## Nossos principais projetos
 
 | Projeto | O que é |
 |---|---|
 | **VOX SUS** | Ouvidoria estratégica da SMS-Rio. Reúne os chamados da Ouvidoria 1746 relacionados à saúde num painel com indicadores, busca, filtros por bairro, categoria e status, tempo de resposta e nuvem de palavras, e acompanha as redes sociais da secretaria. Ajuda a gestão a enxergar o que o cidadão está pedindo. |
 | **Histórico Clínico Integrado (HCI)** | Reúne, num só lugar, os dados de saúde de uma pessoa vindos de diferentes unidades e prontuários da rede municipal, da atenção primária aos hospitais. O profissional de saúde consulta o histórico completo do paciente, com acesso controlado e registrado. |
 | **Meu Gabinete** | Painel de dados da SMS-Rio para a gestão. Reúne módulos como regulação, fluxo de regulação e atenção primária, e calcula o desempenho das equipes da APS. O acesso é liberado por módulo, de acordo com o perfil de cada usuário. |
-| **Onde ser atendido** | Mapa da rede SUS do Rio. A pessoa digita o endereço e encontra a unidade mais próxima, a Clínica da Família do seu território, o horário, o telefone e a rota. Cobre mais de 570 unidades, com base em dados abertos do DATA.RIO e do CNES. |
 | **Smart Ticket** | Sistema de suporte com triagem por IA. Quem solicita descreve o problema em linguagem natural, e a IA identifica o tema, avalia gravidade, urgência e tendência, calcula a prioridade e o prazo (SLA) e atribui um responsável. Se faltar informação, ela pergunta. |
 | **SAGA** (Sistema de Autenticação e Gestão de Aplicações) | Cadastro central dos sistemas e microsserviços da Saúde Digital e da autenticação segura entre eles. Cada sistema se identifica de forma padronizada, e a SMS tem um catálogo único do que existe e de quem se conecta a quê. |
 | **Comunicação Saúde Digital** | Serviço de envio de e-mails transacionais para os sistemas da SMS-Rio. Recebe o pedido, coloca numa fila, envia e guarda o histórico de cada tentativa, com reenvio automático em caso de falha. |
 | **SIGO** (Sistema Integrado de Gestão Operacional) | Sistema do NAQSS, o Núcleo de Atenção à Qualidade dos Serviços de Saúde, para acompanhar profissionais, unidades, escalas, frequência e justificativas. Tem um mapa público da cobertura por unidade, cargo e turno, sem dados pessoais, e uma área interna para a gestão. |
 
-> A lista cresce com o tempo. Os repositórios públicos aparecem na aba **Repositories** desta organização.
+> E crescendo!
 
 ## Referência
 
-O portal **[saudedigital.rio](https://saudedigital.rio)** é a nossa vitrine: reúne os projetos, as equipes, os materiais, as notícias e os eventos da saúde digital do Rio. Comece por lá para conhecer melhor o nosso trabalho.
+O portal **[saudedigital.rio](https://saudedigital.rio)** a vitrine não só do CIT, mas da inovação tecnológica na SMS como um todo: reúne os projetos, as equipes, os materiais, as notícias e os eventos da saúde digital do Rio. Comece por lá para conhecer melhor o nosso trabalho.
 
 ## Contato
 
