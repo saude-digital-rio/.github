@@ -1,3 +1,5 @@
+![Ilustração da saúde pública conectada no Rio de Janeiro, com a marca da Prefeitura do Rio e Saúde](assets/cit-sms-rio-banner.png)
+
 # Comitê de Inovação e Tecnologia da SMS-Rio
 
 **Tecnologia a serviço da saúde pública carioca.**
