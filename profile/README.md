@@ -1,6 +1,6 @@
 ![Ilustração da saúde pública conectada no Rio de Janeiro, com a marca da Prefeitura do Rio e Saúde](assets/cit-sms-rio-banner.png)
 
-# Comitê de Inovação e Tecnologia da SMS-Rio
+# Saúde Digital Rio
 
 **Tecnologia a serviço da saúde pública carioca.**
 
@@ -12,11 +12,15 @@
 
 ## Quem somos
 
-O **Comitê de Inovação e Tecnologia (CIT)** da Secretaria Municipal de Saúde do Rio de Janeiro (SMS-Rio) apoia a tecnologia da saúde pública da cidade. Atuamos junto às subsecretarias e aos órgãos da SMS, como SUBGERAL, SUBPAV, SUBHUE, SUBG e IVISA-Rio.
+A Secretaria Municipal de Saúde do Rio de Janeiro (SMS-Rio) é um polo de tecnologia em apoio a saúde pública da cidade. Temos uma estrutura de subsecretarias (como SUBGERAL, SUBPAV, SUBHUE, SUBG), instituto (IVISA-Rio), e setores transversais (CIT, por exemplo).
 
-Nosso trabalho é:
-	
-- Implementar e gerenciar as ações de dados alinhados com a inovação e tecnologia em saúde, em conformidade com as diretrizes do Sistema Único de Saúde - SUS e com as prioridades estratégicas do município do Rio de Janeiro;
+Esta organização (https://github.com/saude-digital-rio) é gerenciada pelo CIT, mas é composta de projetos de demais setores da SMS-Rio.
+
+### O Comitê de Inovação e Tecnologia
+
+O CIT implementa e gerencia as ações de dados alinhados com a inovação e tecnologia em saúde, em conformidade com as diretrizes do Sistema Único de Saúde - SUS e com as prioridades estratégicas do município do Rio de Janeiro.
+
+Além disso, o comitê foi construído para:
 - gerenciar as ações de integração, interoperabilidade e segurança dos dados para subsidiar a tomada de decisão, o monitoramento e a avaliação das ações e serviços de saúde, com vistas à consolidação de políticas públicas baseadas em evidências;
 - monitorar o repositório de dados centralizados da Secretaria Municipal de Saúde, com a função de centralização, integração, catalogação e compartilhamento de dados;
 - prestar apoio técnico às unidades e setores da SMS na incorporação e uso adequado de tecnologia da informação, inteligência artificial e soluções de armazenamento e proteção de dados;
